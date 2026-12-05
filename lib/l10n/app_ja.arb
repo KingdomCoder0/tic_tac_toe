@@ -1,0 +1,58 @@
+{
+  "@@locale": "ja",
+  "appTitle": "○×ゲーム",
+  "newGame": "新しいゲーム",
+  "settings": "設定",
+  "game": "ゲーム",
+  "about": "アプリについて",
+  "privacyPolicy": "プライバシーポリシー",
+  "openNavigationMenu": "ナビゲーションメニューを開く",
+  "collapseSidebar": "サイドバーを折りたたむ",
+  "expandSidebar": "サイドバーを展開",
+  "singlePlayer": "1人プレイ",
+  "twoPlayer": "2人プレイ",
+  "difficulty": "難易度",
+  "easy": "簡単",
+  "medium": "普通",
+  "hard": "難しい",
+  "playAs": "使用するマーク",
+  "firstPlayer": "先手",
+  "secondPlayer": "後手",
+  "yourTurn": "あなたの番です",
+  "computerThinking": "コンピューターが考えています…",
+  "computerWins": "コンピューターの勝ちです！",
+  "draw": "引き分けです！",
+  "winner": "プレイヤー{player}の勝ちです！",
+  "youWin": "あなたの勝ちです！",
+  "playerTurn": "プレイヤー{player}の番です",
+  "appearance": "外観",
+  "theme": "テーマ",
+  "systemDefault": "システム設定に従う",
+  "light": "ライト",
+  "dark": "ダーク",
+  "language": "言語",
+  "singlePlayerGame": "1人プレイのゲーム",
+  "turnOrder": "手番の順序",
+  "alwaysGoFirst": "常に先手になる",
+  "alwaysGoSecond": "常に後手になる",
+  "alternateEachGame": "ゲームごとに交替する",
+  "singlePlayerOptionsHint": "これらのオプションは1人プレイモードに適用されます。",
+  "switchToSinglePlayerHint": "これらのオプションを変更するには1人プレイモードに切り替えてください。",
+  "aboutDescription": "Flutterで作成された○×ゲームです。",
+  "aboutGameplay": "コンピューターまたは他のプレイヤーと対戦できます。",
+  "privacyPolicyError": "プライバシーポリシーを開けませんでした。",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

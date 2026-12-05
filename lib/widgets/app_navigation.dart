@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 
 class AppNavigation extends StatelessWidget {
   const AppNavigation({
@@ -18,19 +19,23 @@ class AppNavigation extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     if (!isWide) {
       return ListView(
         padding: const EdgeInsets.symmetric(vertical: 8),
         children: [
-          const ListTile(
-            leading: Icon(Icons.grid_3x3),
-            title: Text('Tic-Tac-Toe',
-                style: TextStyle(fontWeight: FontWeight.bold)),
+          ListTile(
+            leading: const Icon(Icons.grid_3x3),
+            title: Text(
+              l10n.appTitle,
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
           ),
           const Divider(),
-          _drawerItem(Icons.gamepad_outlined, 'Game', 0),
-          _drawerItem(Icons.settings_outlined, 'Settings', 1),
-          _drawerItem(Icons.info_outline, 'About', 2),
+          _drawerItem(l10n.game, Icons.gamepad_outlined, 0),
+          _drawerItem(l10n.settings, Icons.settings_outlined, 1),
+          _drawerItem(l10n.about, Icons.info_outline, 2),
         ],
       );
     }
@@ -44,7 +49,9 @@ class AppNavigation extends StatelessWidget {
           Align(
             alignment: expanded ? Alignment.centerRight : Alignment.center,
             child: IconButton(
-              tooltip: expanded ? 'Collapse sidebar' : 'Expand sidebar',
+              tooltip: expanded
+                  ? l10n.collapseSidebar
+                  : l10n.expandSidebar,
               icon: Icon(expanded ? Icons.menu_open : Icons.menu),
               onPressed: onToggleExpanded,
             ),
@@ -57,21 +64,21 @@ class AppNavigation extends StatelessWidget {
               selectedIndex: selectedIndex,
               labelType: expanded ? null : NavigationRailLabelType.none,
               onDestinationSelected: onDestinationSelected,
-              destinations: const [
+              destinations: [
                 NavigationRailDestination(
-                  icon: Icon(Icons.gamepad_outlined),
-                  selectedIcon: Icon(Icons.gamepad),
-                  label: Text('Game'),
+                  icon: const Icon(Icons.gamepad_outlined),
+                  selectedIcon: const Icon(Icons.gamepad),
+                  label: Text(l10n.game),
                 ),
                 NavigationRailDestination(
-                  icon: Icon(Icons.settings_outlined),
-                  selectedIcon: Icon(Icons.settings),
-                  label: Text('Settings'),
+                  icon: const Icon(Icons.settings_outlined),
+                  selectedIcon: const Icon(Icons.settings),
+                  label: Text(l10n.settings),
                 ),
                 NavigationRailDestination(
-                  icon: Icon(Icons.info_outline),
-                  selectedIcon: Icon(Icons.info),
-                  label: Text('About'),
+                  icon: const Icon(Icons.info_outline),
+                  selectedIcon: const Icon(Icons.info),
+                  label: Text(l10n.about),
                 ),
               ],
             ),
@@ -81,7 +88,7 @@ class AppNavigation extends StatelessWidget {
     );
   }
 
-  Widget _drawerItem(IconData icon, String label, int index) {
+  Widget _drawerItem(String label, IconData icon, int index) {
     return ListTile(
       leading: Icon(icon),
       title: Text(label),

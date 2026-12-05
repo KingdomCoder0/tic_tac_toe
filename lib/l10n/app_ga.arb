@@ -1,0 +1,58 @@
+{
+  "@@locale": "ga",
+  "appTitle": "Tic-Tac-Toe",
+  "newGame": "Cluiche Nua",
+  "settings": "Socruithe",
+  "game": "Cluiche",
+  "about": "Maidir leis",
+  "privacyPolicy": "Polasaí Príobháideachais",
+  "openNavigationMenu": "Oscail an roghchlár nascleanúna",
+  "collapseSidebar": "Laghdaigh an barra taoibh",
+  "expandSidebar": "Leathnaigh an barra taoibh",
+  "singlePlayer": "Imreoir Amháin",
+  "twoPlayer": "Dhá Imreoir",
+  "difficulty": "Deacracht",
+  "easy": "Éasca",
+  "medium": "Measartha",
+  "hard": "Deacair",
+  "playAs": "Imir mar",
+  "firstPlayer": "An Chéad Imreoir",
+  "secondPlayer": "An Dara Imreoir",
+  "yourTurn": "Do sheal",
+  "computerThinking": "Tá an ríomhaire ag smaoineamh…",
+  "computerWins": "Bhuaigh an ríomhaire!",
+  "draw": "Comhscór!",
+  "winner": "Bhuaigh imreoir {player}!",
+  "youWin": "Bhuaigh tú!",
+  "playerTurn": "Seal imreora {player}",
+  "appearance": "Cuma",
+  "theme": "Téama",
+  "systemDefault": "Réamhshocrú an chórais",
+  "light": "Geal",
+  "dark": "Dorcha",
+  "language": "Teanga",
+  "singlePlayerGame": "Cluiche aon-imreora",
+  "turnOrder": "Ord na sealanna",
+  "alwaysGoFirst": "Tosaigh i gcónaí",
+  "alwaysGoSecond": "Imir sa dara háit i gcónaí",
+  "alternateEachGame": "Malartaigh gach cluiche",
+  "singlePlayerOptionsHint": "Baineann na roghanna seo leis an mód aon-imreora.",
+  "switchToSinglePlayerHint": "Athraigh go mód aon-imreora chun na roghanna seo a athrú.",
+  "aboutDescription": "Cluiche Tic-Tac-Toe déanta le Flutter.",
+  "aboutGameplay": "Imir in aghaidh an ríomhaire nó imreora eile.",
+  "privacyPolicyError": "Níorbh fhéidir an polasaí príobháideachais a oscailt.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

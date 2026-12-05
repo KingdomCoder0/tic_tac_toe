@@ -1,0 +1,58 @@
+{
+  "@@locale": "ca",
+  "appTitle": "Tres en ratlla",
+  "newGame": "Partida nova",
+  "settings": "Configuració",
+  "game": "Joc",
+  "about": "Quant a",
+  "privacyPolicy": "Política de privadesa",
+  "openNavigationMenu": "Obre el menú de navegació",
+  "collapseSidebar": "Redueix la barra lateral",
+  "expandSidebar": "Amplia la barra lateral",
+  "singlePlayer": "Un jugador",
+  "twoPlayer": "Dos jugadors",
+  "difficulty": "Dificultat",
+  "easy": "Fàcil",
+  "medium": "Mitjana",
+  "hard": "Difícil",
+  "playAs": "Juga com a",
+  "firstPlayer": "Primer jugador",
+  "secondPlayer": "Segon jugador",
+  "yourTurn": "El teu torn",
+  "computerThinking": "L'ordinador està pensant…",
+  "computerWins": "L'ordinador guanya!",
+  "draw": "Empat!",
+  "winner": "El jugador {player} guanya!",
+  "youWin": "Has guanyat!",
+  "playerTurn": "Torn del jugador {player}",
+  "appearance": "Aparença",
+  "theme": "Tema",
+  "systemDefault": "Predeterminat del sistema",
+  "light": "Clar",
+  "dark": "Fosc",
+  "language": "Llengua",
+  "singlePlayerGame": "Partida d'un jugador",
+  "turnOrder": "Ordre dels torns",
+  "alwaysGoFirst": "Comença sempre primer",
+  "alwaysGoSecond": "Comença sempre segon",
+  "alternateEachGame": "Alterna a cada partida",
+  "singlePlayerOptionsHint": "Aquestes opcions s'apliquen al mode d'un jugador.",
+  "switchToSinglePlayerHint": "Canvia al mode d'un jugador per modificar aquestes opcions.",
+  "aboutDescription": "Un joc de tres en ratlla creat amb Flutter.",
+  "aboutGameplay": "Juga contra l'ordinador o una altra persona.",
+  "privacyPolicyError": "No s'ha pogut obrir la política de privadesa.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

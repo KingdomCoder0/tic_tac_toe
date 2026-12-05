@@ -1,0 +1,58 @@
+{
+  "@@locale": "bn",
+  "appTitle": "টিক-ট্যাক-টো",
+  "newGame": "নতুন খেলা",
+  "settings": "সেটিংস",
+  "game": "খেলা",
+  "about": "পরিচিতি",
+  "privacyPolicy": "গোপনীয়তা নীতি",
+  "openNavigationMenu": "নেভিগেশন মেনু খুলুন",
+  "collapseSidebar": "সাইডবার গুটিয়ে নিন",
+  "expandSidebar": "সাইডবার প্রসারিত করুন",
+  "singlePlayer": "একজন খেলোয়াড়",
+  "twoPlayer": "দুইজন খেলোয়াড়",
+  "difficulty": "কঠিনতার মাত্রা",
+  "easy": "সহজ",
+  "medium": "মাঝারি",
+  "hard": "কঠিন",
+  "playAs": "যে চিহ্নে খেলবেন",
+  "firstPlayer": "প্রথম খেলোয়াড়",
+  "secondPlayer": "দ্বিতীয় খেলোয়াড়",
+  "yourTurn": "আপনার পালা",
+  "computerThinking": "কম্পিউটার ভাবছে…",
+  "computerWins": "কম্পিউটার জিতেছে!",
+  "draw": "খেলা ড্র হয়েছে!",
+  "winner": "খেলোয়াড় {player} জিতেছে!",
+  "youWin": "আপনি জিতেছেন!",
+  "playerTurn": "খেলোয়াড় {player}-এর পালা",
+  "appearance": "চেহারা",
+  "theme": "থিম",
+  "systemDefault": "সিস্টেমের ডিফল্ট",
+  "light": "হালকা",
+  "dark": "গাঢ়",
+  "language": "ভাষা",
+  "singlePlayerGame": "একজনের খেলা",
+  "turnOrder": "চালের ক্রম",
+  "alwaysGoFirst": "সবসময় প্রথমে চাল দিন",
+  "alwaysGoSecond": "সবসময় দ্বিতীয়ে চাল দিন",
+  "alternateEachGame": "প্রতিটি খেলায় পালা বদলান",
+  "singlePlayerOptionsHint": "এই বিকল্পগুলো একজন খেলোয়াড়ের মোডে প্রযোজ্য।",
+  "switchToSinglePlayerHint": "এই বিকল্পগুলো বদলাতে একজন খেলোয়াড়ের মোডে যান।",
+  "aboutDescription": "Flutter দিয়ে তৈরি একটি টিক-ট্যাক-টো খেলা।",
+  "aboutGameplay": "কম্পিউটার বা অন্য একজন খেলোয়াড়ের বিরুদ্ধে খেলুন।",
+  "privacyPolicyError": "গোপনীয়তা নীতি খোলা যায়নি।",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

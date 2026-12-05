@@ -1,0 +1,58 @@
+{
+  "@@locale": "ar",
+  "appTitle": "إكس أو",
+  "newGame": "لعبة جديدة",
+  "settings": "الإعدادات",
+  "game": "اللعبة",
+  "about": "حول التطبيق",
+  "privacyPolicy": "سياسة الخصوصية",
+  "openNavigationMenu": "فتح قائمة التنقل",
+  "collapseSidebar": "تصغير الشريط الجانبي",
+  "expandSidebar": "توسيع الشريط الجانبي",
+  "singlePlayer": "لاعب واحد",
+  "twoPlayer": "لاعبان",
+  "difficulty": "الصعوبة",
+  "easy": "سهل",
+  "medium": "متوسط",
+  "hard": "صعب",
+  "playAs": "العب باستخدام",
+  "firstPlayer": "اللاعب الأول",
+  "secondPlayer": "اللاعب الثاني",
+  "yourTurn": "دورك",
+  "computerThinking": "الكمبيوتر يفكر…",
+  "computerWins": "فاز الكمبيوتر!",
+  "draw": "تعادل!",
+  "winner": "اللاعب {player} يفوز!",
+  "youWin": "لقد فزت!",
+  "playerTurn": "دور اللاعب {player}",
+  "appearance": "المظهر",
+  "theme": "السمة",
+  "systemDefault": "إعداد النظام الافتراضي",
+  "light": "فاتح",
+  "dark": "داكن",
+  "language": "اللغة",
+  "singlePlayerGame": "لعبة لاعب واحد",
+  "turnOrder": "ترتيب الأدوار",
+  "alwaysGoFirst": "البدء دائمًا أولًا",
+  "alwaysGoSecond": "البدء دائمًا ثانيًا",
+  "alternateEachGame": "التناوب في كل لعبة",
+  "singlePlayerOptionsHint": "تنطبق هذه الخيارات على وضع اللاعب الواحد.",
+  "switchToSinglePlayerHint": "انتقل إلى وضع اللاعب الواحد لتغيير هذه الخيارات.",
+  "aboutDescription": "لعبة إكس أو مبنية باستخدام Flutter.",
+  "aboutGameplay": "العب ضد الكمبيوتر أو لاعب آخر.",
+  "privacyPolicyError": "تعذّر فتح سياسة الخصوصية.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

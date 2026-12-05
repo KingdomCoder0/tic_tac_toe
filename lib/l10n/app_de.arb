@@ -1,0 +1,58 @@
+{
+  "@@locale": "de",
+  "appTitle": "Tic-Tac-Toe",
+  "newGame": "Neues Spiel",
+  "settings": "Einstellungen",
+  "game": "Spiel",
+  "about": "Über",
+  "privacyPolicy": "Datenschutzerklärung",
+  "openNavigationMenu": "Navigationsmenü öffnen",
+  "collapseSidebar": "Seitenleiste einklappen",
+  "expandSidebar": "Seitenleiste ausklappen",
+  "singlePlayer": "Einzelspieler",
+  "twoPlayer": "Zwei Spieler",
+  "difficulty": "Schwierigkeit",
+  "easy": "Einfach",
+  "medium": "Mittel",
+  "hard": "Schwer",
+  "playAs": "Spielen als",
+  "firstPlayer": "Erster Spieler",
+  "secondPlayer": "Zweiter Spieler",
+  "yourTurn": "Du bist am Zug",
+  "computerThinking": "Computer denkt nach…",
+  "computerWins": "Der Computer gewinnt!",
+  "draw": "Unentschieden!",
+  "winner": "Spieler {player} gewinnt!",
+  "youWin": "Du gewinnst!",
+  "playerTurn": "Spieler {player} ist am Zug",
+  "appearance": "Darstellung",
+  "theme": "Design",
+  "systemDefault": "Systemstandard",
+  "light": "Hell",
+  "dark": "Dunkel",
+  "language": "Sprache",
+  "singlePlayerGame": "Einzelspieler-Spiel",
+  "turnOrder": "Zugreihenfolge",
+  "alwaysGoFirst": "Immer zuerst spielen",
+  "alwaysGoSecond": "Immer als Zweiter spielen",
+  "alternateEachGame": "Bei jedem Spiel wechseln",
+  "singlePlayerOptionsHint": "Diese Optionen gelten für den Einzelspielermodus.",
+  "switchToSinglePlayerHint": "Wechsle in den Einzelspielermodus, um diese Optionen zu ändern.",
+  "aboutDescription": "Ein Tic-Tac-Toe-Spiel, erstellt mit Flutter.",
+  "aboutGameplay": "Spiele gegen den Computer oder eine andere Person.",
+  "privacyPolicyError": "Die Datenschutzerklärung konnte nicht geöffnet werden.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

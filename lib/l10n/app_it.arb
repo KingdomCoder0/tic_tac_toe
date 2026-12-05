@@ -1,0 +1,58 @@
+{
+  "@@locale": "it",
+  "appTitle": "Tris",
+  "newGame": "Nuova partita",
+  "settings": "Impostazioni",
+  "game": "Gioco",
+  "about": "Informazioni",
+  "privacyPolicy": "Informativa sulla privacy",
+  "openNavigationMenu": "Apri il menu di navigazione",
+  "collapseSidebar": "Comprimi la barra laterale",
+  "expandSidebar": "Espandi la barra laterale",
+  "singlePlayer": "Giocatore singolo",
+  "twoPlayer": "Due giocatori",
+  "difficulty": "Difficoltà",
+  "easy": "Facile",
+  "medium": "Media",
+  "hard": "Difficile",
+  "playAs": "Gioca come",
+  "firstPlayer": "Primo giocatore",
+  "secondPlayer": "Secondo giocatore",
+  "yourTurn": "Tocca a te",
+  "computerThinking": "Il computer sta pensando…",
+  "computerWins": "Il computer vince!",
+  "draw": "Pareggio!",
+  "winner": "Il giocatore {player} vince!",
+  "youWin": "Hai vinto!",
+  "playerTurn": "Turno del giocatore {player}",
+  "appearance": "Aspetto",
+  "theme": "Tema",
+  "systemDefault": "Predefinito di sistema",
+  "light": "Chiaro",
+  "dark": "Scuro",
+  "language": "Lingua",
+  "singlePlayerGame": "Partita per un giocatore",
+  "turnOrder": "Ordine dei turni",
+  "alwaysGoFirst": "Gioca sempre per primo",
+  "alwaysGoSecond": "Gioca sempre per secondo",
+  "alternateEachGame": "Alterna a ogni partita",
+  "singlePlayerOptionsHint": "Queste opzioni si applicano alla modalità a 1 giocatore.",
+  "switchToSinglePlayerHint": "Passa alla modalità a 1 giocatore per modificare queste opzioni.",
+  "aboutDescription": "Un gioco di tris realizzato con Flutter.",
+  "aboutGameplay": "Gioca contro il computer o un'altra persona.",
+  "privacyPolicyError": "Impossibile aprire l'informativa sulla privacy.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'game/game_controller.dart';
+import 'l10n/app_localizations.dart';
 import 'pages/about_page.dart';
 import 'pages/game_screen.dart';
 import 'pages/settings_page.dart';
@@ -11,10 +12,14 @@ class GamePage extends StatefulWidget {
     super.key,
     required this.themeMode,
     required this.onThemeModeChanged,
+    required this.locale,
+    required this.onLocaleChanged,
   });
 
   final ThemeMode themeMode;
   final ValueChanged<ThemeMode> onThemeModeChanged;
+  final Locale? locale;
+  final ValueChanged<Locale?> onLocaleChanged;
 
   @override
   State<GamePage> createState() => _GamePageState();
@@ -54,6 +59,7 @@ class _GamePageState extends State<GamePage> {
   @override
   Widget build(BuildContext context) {
     final isWide = MediaQuery.sizeOf(context).width >= 800;
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       key: _scaffoldKey,
@@ -75,11 +81,11 @@ class _GamePageState extends State<GamePage> {
         leading: isWide
             ? null
             : IconButton(
-                tooltip: 'Open navigation menu',
+                tooltip: l10n.openNavigationMenu,
                 icon: const Icon(Icons.menu),
                 onPressed: () => _scaffoldKey.currentState?.openDrawer(),
               ),
-        title: const Text('Tic-Tac-Toe'),
+        title: Text(l10n.appTitle),
         centerTitle: true,
       ),
       body: SafeArea(
@@ -111,6 +117,8 @@ class _GamePageState extends State<GamePage> {
           controller: _controller,
           themeMode: widget.themeMode,
           onThemeModeChanged: widget.onThemeModeChanged,
+          locale: widget.locale,
+          onLocaleChanged: widget.onLocaleChanged,
         );
       case 2:
         return const AboutPage();

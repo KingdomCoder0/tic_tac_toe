@@ -1,0 +1,58 @@
+{
+  "@@locale": "es",
+  "appTitle": "Tres en raya",
+  "newGame": "Nueva partida",
+  "settings": "Configuración",
+  "game": "Juego",
+  "about": "Acerca de",
+  "privacyPolicy": "Política de privacidad",
+  "openNavigationMenu": "Abrir menú de navegación",
+  "collapseSidebar": "Contraer la barra lateral",
+  "expandSidebar": "Expandir la barra lateral",
+  "singlePlayer": "Un jugador",
+  "twoPlayer": "Dos jugadores",
+  "difficulty": "Dificultad",
+  "easy": "Fácil",
+  "medium": "Media",
+  "hard": "Difícil",
+  "playAs": "Jugar como",
+  "firstPlayer": "Primer jugador",
+  "secondPlayer": "Segundo jugador",
+  "yourTurn": "Tu turno",
+  "computerThinking": "El ordenador está pensando…",
+  "computerWins": "¡Gana el ordenador!",
+  "draw": "¡Empate!",
+  "winner": "¡El jugador {player} gana!",
+  "youWin": "¡Has ganado!",
+  "playerTurn": "Turno del jugador {player}",
+  "appearance": "Apariencia",
+  "theme": "Tema",
+  "systemDefault": "Predeterminado del sistema",
+  "light": "Claro",
+  "dark": "Oscuro",
+  "language": "Idioma",
+  "singlePlayerGame": "Partida de un jugador",
+  "turnOrder": "Orden de turno",
+  "alwaysGoFirst": "Jugar siempre primero",
+  "alwaysGoSecond": "Jugar siempre segundo",
+  "alternateEachGame": "Alternar en cada partida",
+  "singlePlayerOptionsHint": "Estas opciones se aplican al modo de 1 jugador.",
+  "switchToSinglePlayerHint": "Cambia al modo de 1 jugador para modificar estas opciones.",
+  "aboutDescription": "Un juego de tres en raya creado con Flutter.",
+  "aboutGameplay": "Juega contra el ordenador o contra otra persona.",
+  "privacyPolicyError": "No se pudo abrir la política de privacidad.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

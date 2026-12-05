@@ -1,0 +1,58 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Morpion",
+  "newGame": "Nouvelle partie",
+  "settings": "Paramètres",
+  "game": "Jeu",
+  "about": "À propos",
+  "privacyPolicy": "Politique de confidentialité",
+  "openNavigationMenu": "Ouvrir le menu de navigation",
+  "collapseSidebar": "Réduire la barre latérale",
+  "expandSidebar": "Développer la barre latérale",
+  "singlePlayer": "Un joueur",
+  "twoPlayer": "Deux joueurs",
+  "difficulty": "Difficulté",
+  "easy": "Facile",
+  "medium": "Moyen",
+  "hard": "Difficile",
+  "playAs": "Jouer en tant que",
+  "firstPlayer": "Premier joueur",
+  "secondPlayer": "Deuxième joueur",
+  "yourTurn": "À votre tour",
+  "computerThinking": "L’ordinateur réfléchit…",
+  "computerWins": "L’ordinateur gagne !",
+  "draw": "Match nul !",
+  "winner": "Le joueur {player} gagne !",
+  "youWin": "Vous avez gagné !",
+  "playerTurn": "Tour du joueur {player}",
+  "appearance": "Apparence",
+  "theme": "Thème",
+  "systemDefault": "Par défaut du système",
+  "light": "Clair",
+  "dark": "Sombre",
+  "language": "Langue",
+  "singlePlayerGame": "Partie à un joueur",
+  "turnOrder": "Ordre de jeu",
+  "alwaysGoFirst": "Toujours jouer en premier",
+  "alwaysGoSecond": "Toujours jouer en deuxième",
+  "alternateEachGame": "Alterner à chaque partie",
+  "singlePlayerOptionsHint": "Ces options s’appliquent au mode 1 joueur.",
+  "switchToSinglePlayerHint": "Passez en mode 1 joueur pour modifier ces options.",
+  "aboutDescription": "Un jeu de morpion créé avec Flutter.",
+  "aboutGameplay": "Jouez contre l’ordinateur ou une autre personne.",
+  "privacyPolicyError": "Impossible d’ouvrir la politique de confidentialité.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "@@locale": "eu",
+  "appTitle": "Hiru marran",
+  "newGame": "Partida berria",
+  "settings": "Ezarpenak",
+  "game": "Jokoa",
+  "about": "Honi buruz",
+  "privacyPolicy": "Pribatutasun-politika",
+  "openNavigationMenu": "Ireki nabigazio-menua",
+  "collapseSidebar": "Tolestu alboko barra",
+  "expandSidebar": "Zabaldu alboko barra",
+  "singlePlayer": "Jokalari bat",
+  "twoPlayer": "Bi jokalari",
+  "difficulty": "Zailtasuna",
+  "easy": "Erraza",
+  "medium": "Ertaina",
+  "hard": "Zaila",
+  "playAs": "Jokatu honela",
+  "firstPlayer": "Lehen jokalaria",
+  "secondPlayer": "Bigarren jokalaria",
+  "yourTurn": "Zure txanda",
+  "computerThinking": "Ordenagailua pentsatzen ari da…",
+  "computerWins": "Ordenagailuak irabazi du!",
+  "draw": "Berdinketa!",
+  "winner": "{player} jokalariak irabazi du!",
+  "youWin": "Irabazi duzu!",
+  "playerTurn": "{player} jokalariaren txanda",
+  "appearance": "Itxura",
+  "theme": "Gaia",
+  "systemDefault": "Sistemaren lehenetsia",
+  "light": "Argia",
+  "dark": "Iluna",
+  "language": "Hizkuntza",
+  "singlePlayerGame": "Jokalari bakarreko partida",
+  "turnOrder": "Txanden ordena",
+  "alwaysGoFirst": "Hasi beti lehenengo",
+  "alwaysGoSecond": "Hasi beti bigarren",
+  "alternateEachGame": "Txandakatu partida bakoitzean",
+  "singlePlayerOptionsHint": "Aukera hauek jokalari bakarreko moduan aplikatzen dira.",
+  "switchToSinglePlayerHint": "Aldatu jokalari bakarreko modura aukera hauek aldatzeko.",
+  "aboutDescription": "Flutter erabiliz sortutako hiru marrako jokoa.",
+  "aboutGameplay": "Jokatu ordenagailuaren edo beste jokalari baten aurka.",
+  "privacyPolicyError": "Ezin izan da pribatutasun-politika ireki.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

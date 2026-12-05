@@ -1,0 +1,58 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Jogo do Galo",
+  "newGame": "Novo jogo",
+  "settings": "Definições",
+  "game": "Jogo",
+  "about": "Sobre",
+  "privacyPolicy": "Política de privacidade",
+  "openNavigationMenu": "Abrir menu de navegação",
+  "collapseSidebar": "Recolher barra lateral",
+  "expandSidebar": "Expandir barra lateral",
+  "singlePlayer": "Um jogador",
+  "twoPlayer": "Dois jogadores",
+  "difficulty": "Dificuldade",
+  "easy": "Fácil",
+  "medium": "Médio",
+  "hard": "Difícil",
+  "playAs": "Jogar como",
+  "firstPlayer": "Primeiro jogador",
+  "secondPlayer": "Segundo jogador",
+  "yourTurn": "É a sua vez",
+  "computerThinking": "O computador está a pensar…",
+  "computerWins": "O computador ganhou!",
+  "draw": "Empate!",
+  "winner": "O jogador {player} ganhou!",
+  "youWin": "Ganhou!",
+  "playerTurn": "Vez do jogador {player}",
+  "appearance": "Aparência",
+  "theme": "Tema",
+  "systemDefault": "Predefinição do sistema",
+  "light": "Claro",
+  "dark": "Escuro",
+  "language": "Idioma",
+  "singlePlayerGame": "Jogo para um jogador",
+  "turnOrder": "Ordem de jogo",
+  "alwaysGoFirst": "Jogar sempre primeiro",
+  "alwaysGoSecond": "Jogar sempre em segundo",
+  "alternateEachGame": "Alternar em cada jogo",
+  "singlePlayerOptionsHint": "Estas opções aplicam-se ao modo de 1 jogador.",
+  "switchToSinglePlayerHint": "Mude para o modo de 1 jogador para alterar estas opções.",
+  "aboutDescription": "Um jogo do galo desenvolvido com Flutter.",
+  "aboutGameplay": "Jogue contra o computador ou outra pessoa.",
+  "privacyPolicyError": "Não foi possível abrir a política de privacidade.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

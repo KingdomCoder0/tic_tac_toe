@@ -1,0 +1,58 @@
+{
+  "@@locale": "id",
+  "appTitle": "Tic-Tac-Toe",
+  "newGame": "Permainan Baru",
+  "settings": "Pengaturan",
+  "game": "Permainan",
+  "about": "Tentang",
+  "privacyPolicy": "Kebijakan Privasi",
+  "openNavigationMenu": "Buka menu navigasi",
+  "collapseSidebar": "Ciutkan bilah samping",
+  "expandSidebar": "Perluas bilah samping",
+  "singlePlayer": "Satu Pemain",
+  "twoPlayer": "Dua Pemain",
+  "difficulty": "Tingkat Kesulitan",
+  "easy": "Mudah",
+  "medium": "Sedang",
+  "hard": "Sulit",
+  "playAs": "Bermain sebagai",
+  "firstPlayer": "Pemain Pertama",
+  "secondPlayer": "Pemain Kedua",
+  "yourTurn": "Giliran Anda",
+  "computerThinking": "Komputer sedang berpikir…",
+  "computerWins": "Komputer menang!",
+  "draw": "Seri!",
+  "winner": "Pemain {player} menang!",
+  "youWin": "Anda menang!",
+  "playerTurn": "Giliran pemain {player}",
+  "appearance": "Tampilan",
+  "theme": "Tema",
+  "systemDefault": "Bawaan Sistem",
+  "light": "Terang",
+  "dark": "Gelap",
+  "language": "Bahasa",
+  "singlePlayerGame": "Permainan satu pemain",
+  "turnOrder": "Urutan giliran",
+  "alwaysGoFirst": "Selalu jalan lebih dulu",
+  "alwaysGoSecond": "Selalu jalan kedua",
+  "alternateEachGame": "Bergantian setiap permainan",
+  "singlePlayerOptionsHint": "Opsi ini berlaku untuk mode satu pemain.",
+  "switchToSinglePlayerHint": "Beralih ke mode satu pemain untuk mengubah opsi ini.",
+  "aboutDescription": "Permainan Tic-Tac-Toe yang dibuat dengan Flutter.",
+  "aboutGameplay": "Bermain melawan komputer atau pemain lain.",
+  "privacyPolicyError": "Kebijakan privasi tidak dapat dibuka.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

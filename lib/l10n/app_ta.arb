@@ -1,0 +1,58 @@
+{
+  "@@locale": "ta",
+  "appTitle": "டிக்-டாக்-டோ",
+  "newGame": "புதிய விளையாட்டு",
+  "settings": "அமைப்புகள்",
+  "game": "விளையாட்டு",
+  "about": "பற்றி",
+  "privacyPolicy": "தனியுரிமைக் கொள்கை",
+  "openNavigationMenu": "வழிசெலுத்தல் பட்டியைத் திற",
+  "collapseSidebar": "பக்கப்பட்டியைச் சுருக்கு",
+  "expandSidebar": "பக்கப்பட்டியை விரி",
+  "singlePlayer": "ஒரு வீரர்",
+  "twoPlayer": "இரு வீரர்கள்",
+  "difficulty": "சிரமம்",
+  "easy": "எளிது",
+  "medium": "நடுத்தரம்",
+  "hard": "கடினம்",
+  "playAs": "இதனுடன் விளையாடு",
+  "firstPlayer": "முதல் வீரர்",
+  "secondPlayer": "இரண்டாவது வீரர்",
+  "yourTurn": "உங்கள் முறை",
+  "computerThinking": "கணினி யோசிக்கிறது…",
+  "computerWins": "கணினி வென்றது!",
+  "draw": "ஆட்டம் சமநிலையில் முடிந்தது!",
+  "winner": "வீரர் {player} வென்றார்!",
+  "youWin": "நீங்கள் வென்றீர்கள்!",
+  "playerTurn": "வீரர் {player} இன் முறை",
+  "appearance": "தோற்றம்",
+  "theme": "தீம்",
+  "systemDefault": "கணினி இயல்புநிலை",
+  "light": "ஒளி",
+  "dark": "இருள்",
+  "language": "மொழி",
+  "singlePlayerGame": "ஒரு வீரர் விளையாட்டு",
+  "turnOrder": "முறை வரிசை",
+  "alwaysGoFirst": "எப்போதும் முதலில் விளையாடு",
+  "alwaysGoSecond": "எப்போதும் இரண்டாவதாக விளையாடு",
+  "alternateEachGame": "ஒவ்வொரு ஆட்டத்திலும் மாறிமாறி விளையாடு",
+  "singlePlayerOptionsHint": "இந்த விருப்பங்கள் ஒரு வீரர் முறைக்குப் பொருந்தும்.",
+  "switchToSinglePlayerHint": "இந்த விருப்பங்களை மாற்ற ஒரு வீரர் முறைக்கு மாறவும்.",
+  "aboutDescription": "Flutter மூலம் உருவாக்கப்பட்ட டிக்-டாக்-டோ விளையாட்டு.",
+  "aboutGameplay": "கணினியுடன் அல்லது மற்றொரு வீரருடன் விளையாடுங்கள்.",
+  "privacyPolicyError": "தனியுரிமைக் கொள்கையைத் திறக்க முடியவில்லை.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

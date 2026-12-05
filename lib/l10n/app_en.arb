@@ -1,0 +1,58 @@
+{
+  "@@locale": "en",
+  "appTitle": "Tic-Tac-Toe",
+  "newGame": "New Game",
+  "settings": "Settings",
+  "game": "Game",
+  "about": "About",
+  "privacyPolicy": "Privacy Policy",
+  "openNavigationMenu": "Open navigation menu",
+  "collapseSidebar": "Collapse sidebar",
+  "expandSidebar": "Expand sidebar",
+  "singlePlayer": "Single Player",
+  "twoPlayer": "Two Players",
+  "difficulty": "Difficulty",
+  "easy": "Easy",
+  "medium": "Medium",
+  "hard": "Hard",
+  "playAs": "Play As",
+  "firstPlayer": "First Player",
+  "secondPlayer": "Second Player",
+  "yourTurn": "Your turn",
+  "computerThinking": "Computer is thinking...",
+  "computerWins": "Computer wins!",
+  "draw": "It's a draw!",
+  "winner": "Player {player} wins!",
+  "youWin": "You win!",
+  "playerTurn": "Player {player}'s turn",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "systemDefault": "System Default",
+  "light": "Light",
+  "dark": "Dark",
+  "language": "Language",
+  "singlePlayerGame": "Single-player game",
+  "turnOrder": "Turn order",
+  "alwaysGoFirst": "Always go first",
+  "alwaysGoSecond": "Always go second",
+  "alternateEachGame": "Alternate each game",
+  "singlePlayerOptionsHint": "These options apply to 1 Player mode.",
+  "switchToSinglePlayerHint": "Switch to 1 Player mode to change these options.",
+  "aboutDescription": "A Tic-Tac-Toe game built with Flutter.",
+  "aboutGameplay": "Play against the computer or another player.",
+  "privacyPolicyError": "Could not open the privacy policy.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

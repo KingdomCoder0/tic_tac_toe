@@ -1,0 +1,58 @@
+{
+  "@@locale": "nl",
+  "appTitle": "Boter-kaas-en-eieren",
+  "newGame": "Nieuw spel",
+  "settings": "Instellingen",
+  "game": "Spel",
+  "about": "Over",
+  "privacyPolicy": "Privacybeleid",
+  "openNavigationMenu": "Navigatiemenu openen",
+  "collapseSidebar": "Zijbalk inklappen",
+  "expandSidebar": "Zijbalk uitklappen",
+  "singlePlayer": "Eén speler",
+  "twoPlayer": "Twee spelers",
+  "difficulty": "Moeilijkheid",
+  "easy": "Makkelijk",
+  "medium": "Gemiddeld",
+  "hard": "Moeilijk",
+  "playAs": "Spelen als",
+  "firstPlayer": "Eerste speler",
+  "secondPlayer": "Tweede speler",
+  "yourTurn": "Jij bent aan de beurt",
+  "computerThinking": "De computer denkt na…",
+  "computerWins": "De computer wint!",
+  "draw": "Gelijkspel!",
+  "winner": "Speler {player} wint!",
+  "youWin": "Je hebt gewonnen!",
+  "playerTurn": "Speler {player} is aan de beurt",
+  "appearance": "Weergave",
+  "theme": "Thema",
+  "systemDefault": "Systeemstandaard",
+  "light": "Licht",
+  "dark": "Donker",
+  "language": "Taal",
+  "singlePlayerGame": "Spel voor één speler",
+  "turnOrder": "Beurtvolgorde",
+  "alwaysGoFirst": "Altijd als eerste gaan",
+  "alwaysGoSecond": "Altijd als tweede gaan",
+  "alternateEachGame": "Wisselen bij elk spel",
+  "singlePlayerOptionsHint": "Deze opties gelden voor de modus voor één speler.",
+  "switchToSinglePlayerHint": "Schakel over naar de modus voor één speler om deze opties te wijzigen.",
+  "aboutDescription": "Een boter-kaas-en-eieren-spel gemaakt met Flutter.",
+  "aboutGameplay": "Speel tegen de computer of een andere speler.",
+  "privacyPolicyError": "Het privacybeleid kon niet worden geopend.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

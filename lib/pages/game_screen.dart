@@ -4,6 +4,7 @@ import '../game/game_controller.dart';
 import '../game/game_settings.dart';
 import '../widgets/game_board.dart';
 import '../tic_tac_toe_ai.dart';
+import '../l10n/app_localizations.dart';
 
 class GameScreen extends StatelessWidget {
   const GameScreen({
@@ -15,6 +16,8 @@ class GameScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
     return SingleChildScrollView(
       padding: const EdgeInsets.all(24),
       child: Center(
@@ -24,16 +27,16 @@ class GameScreen extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               SegmentedButton<GameMode>(
-                segments: const [
+                segments: [
                   ButtonSegment(
                     value: GameMode.singlePlayer,
-                    label: Text('1 Player'),
-                    icon: Icon(Icons.person),
+                    label: Text(l10n.singlePlayer),
+                    icon: const Icon(Icons.person),
                   ),
                   ButtonSegment(
                     value: GameMode.twoPlayer,
-                    label: Text('2 Players'),
-                    icon: Icon(Icons.people),
+                    label: Text(l10n.twoPlayer),
+                    icon: const Icon(Icons.people),
                   ),
                 ],
                 selected: {controller.gameMode},
@@ -45,24 +48,38 @@ class GameScreen extends StatelessWidget {
                 DropdownButtonFormField<AiDifficulty>(
                   key: ValueKey(controller.aiDifficulty),
                   initialValue: controller.aiDifficulty,
-                  decoration: const InputDecoration(
-                    labelText: 'Difficulty',
-                    border: OutlineInputBorder(),
+                  decoration: InputDecoration(
+                    labelText: l10n.difficulty,
+                    border: const OutlineInputBorder(),
                   ),
-                  items: const [
-                    DropdownMenuItem(value: AiDifficulty.easy, child: Text('Easy')),
-                    DropdownMenuItem(value: AiDifficulty.medium, child: Text('Medium')),
-                    DropdownMenuItem(value: AiDifficulty.hard, child: Text('Hard')),
+                  items: [
+                    DropdownMenuItem(
+                      value: AiDifficulty.easy,
+                      child: Text(l10n.easy),
+                    ),
+                    DropdownMenuItem(
+                      value: AiDifficulty.medium,
+                      child: Text(l10n.medium),
+                    ),
+                    DropdownMenuItem(
+                      value: AiDifficulty.hard,
+                      child: Text(l10n.hard),
+                    ),
                   ],
                   onChanged: (value) {
-                    if (value != null) controller.changeDifficulty(value);
+                    if (value != null) {
+                      controller.changeDifficulty(value);
+                    }
                   },
                 ),
               ],
               const SizedBox(height: 24),
               Text(
-                controller.status,
-                style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
+                controller.status(l10n),
+                style: const TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.bold,
+                ),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 30),
@@ -75,7 +92,7 @@ class GameScreen extends StatelessWidget {
               FilledButton.icon(
                 onPressed: controller.newGame,
                 icon: const Icon(Icons.refresh),
-                label: const Text('New Game'),
+                label: Text(l10n.newGame),
               ),
             ],
           ),

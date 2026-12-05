@@ -1,0 +1,58 @@
+{
+  "@@locale": "ur",
+  "appTitle": "ٹک ٹیک ٹو",
+  "newGame": "نیا کھیل",
+  "settings": "ترتیبات",
+  "game": "کھیل",
+  "about": "تعارف",
+  "privacyPolicy": "رازداری کی پالیسی",
+  "openNavigationMenu": "نیویگیشن مینو کھولیں",
+  "collapseSidebar": "سائیڈبار سمیٹیں",
+  "expandSidebar": "سائیڈبار پھیلائیں",
+  "singlePlayer": "ایک کھلاڑی",
+  "twoPlayer": "دو کھلاڑی",
+  "difficulty": "مشکل کی سطح",
+  "easy": "آسان",
+  "medium": "درمیانی",
+  "hard": "مشکل",
+  "playAs": "اس نشان سے کھیلیں",
+  "firstPlayer": "پہلا کھلاڑی",
+  "secondPlayer": "دوسرا کھلاڑی",
+  "yourTurn": "آپ کی باری",
+  "computerThinking": "کمپیوٹر سوچ رہا ہے…",
+  "computerWins": "کمپیوٹر جیت گیا!",
+  "draw": "کھیل برابر ہے!",
+  "winner": "کھلاڑی {player} جیت گیا!",
+  "youWin": "آپ جیت گئے!",
+  "playerTurn": "کھلاڑی {player} کی باری",
+  "appearance": "ظاہری شکل",
+  "theme": "تھیم",
+  "systemDefault": "سسٹم کی طے شدہ ترتیب",
+  "light": "ہلکا",
+  "dark": "گہرا",
+  "language": "زبان",
+  "singlePlayerGame": "ایک کھلاڑی کا کھیل",
+  "turnOrder": "چال کی ترتیب",
+  "alwaysGoFirst": "ہمیشہ پہلی چال چلیں",
+  "alwaysGoSecond": "ہمیشہ دوسری چال چلیں",
+  "alternateEachGame": "ہر کھیل میں باری بدلیں",
+  "singlePlayerOptionsHint": "یہ اختیارات ایک کھلاڑی کے موڈ پر لاگو ہوتے ہیں۔",
+  "switchToSinglePlayerHint": "ان اختیارات کو بدلنے کے لیے ایک کھلاڑی کے موڈ پر جائیں۔",
+  "aboutDescription": "Flutter کے ذریعے بنایا گیا ٹک ٹیک ٹو کھیل۔",
+  "aboutGameplay": "کمپیوٹر یا کسی دوسرے کھلاڑی کے خلاف کھیلیں۔",
+  "privacyPolicyError": "رازداری کی پالیسی نہیں کھولی جا سکی۔",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

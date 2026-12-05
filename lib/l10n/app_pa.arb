@@ -1,0 +1,58 @@
+{
+  "@@locale": "pa",
+  "appTitle": "ਟਿਕ-ਟੈਕ-ਟੋ",
+  "newGame": "ਨਵੀਂ ਖੇਡ",
+  "settings": "ਸੈਟਿੰਗਾਂ",
+  "game": "ਖੇਡ",
+  "about": "ਬਾਰੇ",
+  "privacyPolicy": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+  "openNavigationMenu": "ਨੇਵੀਗੇਸ਼ਨ ਮੀਨੂ ਖੋਲ੍ਹੋ",
+  "collapseSidebar": "ਸਾਈਡਬਾਰ ਸਮੇਟੋ",
+  "expandSidebar": "ਸਾਈਡਬਾਰ ਖੋਲ੍ਹੋ",
+  "singlePlayer": "ਇੱਕ ਖਿਡਾਰੀ",
+  "twoPlayer": "ਦੋ ਖਿਡਾਰੀ",
+  "difficulty": "ਮੁਸ਼ਕਲ",
+  "easy": "ਆਸਾਨ",
+  "medium": "ਦਰਮਿਆਨਾ",
+  "hard": "ਔਖਾ",
+  "playAs": "ਇਸ ਵਜੋਂ ਖੇਡੋ",
+  "firstPlayer": "ਪਹਿਲਾ ਖਿਡਾਰੀ",
+  "secondPlayer": "ਦੂਜਾ ਖਿਡਾਰੀ",
+  "yourTurn": "ਤੁਹਾਡੀ ਵਾਰੀ",
+  "computerThinking": "ਕੰਪਿਊਟਰ ਸੋਚ ਰਿਹਾ ਹੈ…",
+  "computerWins": "ਕੰਪਿਊਟਰ ਜਿੱਤ ਗਿਆ!",
+  "draw": "ਖੇਡ ਬਰਾਬਰ ਰਹੀ!",
+  "winner": "ਖਿਡਾਰੀ {player} ਜਿੱਤ ਗਿਆ!",
+  "youWin": "ਤੁਸੀਂ ਜਿੱਤ ਗਏ!",
+  "playerTurn": "ਖਿਡਾਰੀ {player} ਦੀ ਵਾਰੀ",
+  "appearance": "ਦਿੱਖ",
+  "theme": "ਥੀਮ",
+  "systemDefault": "ਸਿਸਟਮ ਮੂਲ",
+  "light": "ਹਲਕਾ",
+  "dark": "ਗੂੜ੍ਹਾ",
+  "language": "ਭਾਸ਼ਾ",
+  "singlePlayerGame": "ਇੱਕ ਖਿਡਾਰੀ ਦੀ ਖੇਡ",
+  "turnOrder": "ਵਾਰੀ ਦਾ ਕ੍ਰਮ",
+  "alwaysGoFirst": "ਹਮੇਸ਼ਾ ਪਹਿਲਾਂ ਚੱਲੋ",
+  "alwaysGoSecond": "ਹਮੇਸ਼ਾ ਦੂਜੇ ਚੱਲੋ",
+  "alternateEachGame": "ਹਰ ਖੇਡ ਵਿੱਚ ਵਾਰੀ ਬਦਲੋ",
+  "singlePlayerOptionsHint": "ਇਹ ਵਿਕਲਪ ਇੱਕ ਖਿਡਾਰੀ ਮੋਡ ਲਈ ਹਨ।",
+  "switchToSinglePlayerHint": "ਇਹ ਵਿਕਲਪ ਬਦਲਣ ਲਈ ਇੱਕ ਖਿਡਾਰੀ ਮੋਡ ਚੁਣੋ।",
+  "aboutDescription": "Flutter ਨਾਲ ਬਣਾਈ ਗਈ ਟਿਕ-ਟੈਕ-ਟੋ ਖੇਡ।",
+  "aboutGameplay": "ਕੰਪਿਊਟਰ ਜਾਂ ਕਿਸੇ ਹੋਰ ਖਿਡਾਰੀ ਨਾਲ ਖੇਡੋ।",
+  "privacyPolicyError": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ।",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

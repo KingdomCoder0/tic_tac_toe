@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../tic_tac_toe_ai.dart';
 import 'game_settings.dart';
+import '../l10n/app_localizations.dart';
 
 class GameController extends ChangeNotifier {
   GameController({
@@ -249,17 +250,27 @@ class GameController extends ChangeNotifier {
     newGame();
   }
 
-  String get status {
-    if (winner != null) {
-      if (_gameMode == GameMode.twoPlayer) return 'Player $winner wins!';
-      return winner == humanMark ? 'You win!' : 'Computer wins!';
+  String status(AppLocalizations l10n) {
+  if (winner != null) {
+    if (_gameMode == GameMode.twoPlayer) {
+      return l10n.winner('Player $winner');
     }
-    if (draw) return "It's a draw!";
-    if (_gameMode == GameMode.singlePlayer) {
-      return currentPlayer == humanMark ? 'Your turn ($humanMark)' : 'Computer is thinking...';
-    }
-    return "Player $currentPlayer's turn";
+
+    return winner == humanMark
+        ? l10n.youWin
+        : l10n.computerWins;
   }
+
+  if (draw) return l10n.draw;
+
+  if (_gameMode == GameMode.singlePlayer) {
+    return currentPlayer == humanMark
+        ? '${l10n.yourTurn} ($humanMark)'
+        : l10n.computerThinking;
+  }
+
+  return l10n.playerTurn(currentPlayer);
+}
 
   @override
   void dispose() {

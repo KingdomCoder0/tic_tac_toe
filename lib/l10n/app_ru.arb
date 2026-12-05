@@ -1,0 +1,58 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Крестики-нолики",
+  "newGame": "Новая игра",
+  "settings": "Настройки",
+  "game": "Игра",
+  "about": "О приложении",
+  "privacyPolicy": "Политика конфиденциальности",
+  "openNavigationMenu": "Открыть меню навигации",
+  "collapseSidebar": "Свернуть боковую панель",
+  "expandSidebar": "Развернуть боковую панель",
+  "singlePlayer": "Один игрок",
+  "twoPlayer": "Два игрока",
+  "difficulty": "Сложность",
+  "easy": "Лёгкая",
+  "medium": "Средняя",
+  "hard": "Сложная",
+  "playAs": "Играть за",
+  "firstPlayer": "Первый игрок",
+  "secondPlayer": "Второй игрок",
+  "yourTurn": "Ваш ход",
+  "computerThinking": "Компьютер думает…",
+  "computerWins": "Компьютер победил!",
+  "draw": "Ничья!",
+  "winner": "Игрок {player} победил!",
+  "youWin": "Вы победили!",
+  "playerTurn": "Ход игрока {player}",
+  "appearance": "Внешний вид",
+  "theme": "Тема",
+  "systemDefault": "Системная",
+  "light": "Светлая",
+  "dark": "Тёмная",
+  "language": "Язык",
+  "singlePlayerGame": "Игра для одного игрока",
+  "turnOrder": "Порядок ходов",
+  "alwaysGoFirst": "Всегда ходить первым",
+  "alwaysGoSecond": "Всегда ходить вторым",
+  "alternateEachGame": "Чередовать в каждой игре",
+  "singlePlayerOptionsHint": "Эти параметры относятся к режиму для одного игрока.",
+  "switchToSinglePlayerHint": "Переключитесь в режим для одного игрока, чтобы изменить эти параметры.",
+  "aboutDescription": "Игра «Крестики-нолики», созданная с помощью Flutter.",
+  "aboutGameplay": "Играйте против компьютера или другого игрока.",
+  "privacyPolicyError": "Не удалось открыть политику конфиденциальности.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

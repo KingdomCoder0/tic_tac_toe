@@ -1,0 +1,58 @@
+{
+  "@@locale": "pl",
+  "appTitle": "Kółko i krzyżyk",
+  "newGame": "Nowa gra",
+  "settings": "Ustawienia",
+  "game": "Gra",
+  "about": "Informacje",
+  "privacyPolicy": "Polityka prywatności",
+  "openNavigationMenu": "Otwórz menu nawigacyjne",
+  "collapseSidebar": "Zwiń pasek boczny",
+  "expandSidebar": "Rozwiń pasek boczny",
+  "singlePlayer": "Jeden gracz",
+  "twoPlayer": "Dwóch graczy",
+  "difficulty": "Poziom trudności",
+  "easy": "Łatwy",
+  "medium": "Średni",
+  "hard": "Trudny",
+  "playAs": "Graj jako",
+  "firstPlayer": "Pierwszy gracz",
+  "secondPlayer": "Drugi gracz",
+  "yourTurn": "Twoja kolej",
+  "computerThinking": "Komputer myśli…",
+  "computerWins": "Komputer wygrywa!",
+  "draw": "Remis!",
+  "winner": "Wygrywa gracz {player}!",
+  "youWin": "Wygrywasz!",
+  "playerTurn": "Tura gracza {player}",
+  "appearance": "Wygląd",
+  "theme": "Motyw",
+  "systemDefault": "Domyślny systemowy",
+  "light": "Jasny",
+  "dark": "Ciemny",
+  "language": "Język",
+  "singlePlayerGame": "Gra jednoosobowa",
+  "turnOrder": "Kolejność ruchów",
+  "alwaysGoFirst": "Zawsze zaczynaj",
+  "alwaysGoSecond": "Zawsze wykonuj drugi ruch",
+  "alternateEachGame": "Zmieniaj kolejność w każdej grze",
+  "singlePlayerOptionsHint": "Te opcje dotyczą trybu dla jednego gracza.",
+  "switchToSinglePlayerHint": "Przełącz na tryb dla jednego gracza, aby zmienić te opcje.",
+  "aboutDescription": "Gra w kółko i krzyżyk stworzona we Flutterze.",
+  "aboutGameplay": "Graj z komputerem lub inną osobą.",
+  "privacyPolicyError": "Nie można otworzyć polityki prywatności.",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

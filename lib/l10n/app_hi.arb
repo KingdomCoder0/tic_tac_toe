@@ -1,0 +1,58 @@
+{
+  "@@locale": "hi",
+  "appTitle": "टिक-टैक-टो",
+  "newGame": "नया खेल",
+  "settings": "सेटिंग्स",
+  "game": "खेल",
+  "about": "ऐप के बारे में",
+  "privacyPolicy": "गोपनीयता नीति",
+  "openNavigationMenu": "नेविगेशन मेनू खोलें",
+  "collapseSidebar": "साइडबार समेटें",
+  "expandSidebar": "साइडबार फैलाएँ",
+  "singlePlayer": "एक खिलाड़ी",
+  "twoPlayer": "दो खिलाड़ी",
+  "difficulty": "कठिनाई",
+  "easy": "आसान",
+  "medium": "मध्यम",
+  "hard": "कठिन",
+  "playAs": "इस रूप में खेलें",
+  "firstPlayer": "पहला खिलाड़ी",
+  "secondPlayer": "दूसरा खिलाड़ी",
+  "yourTurn": "आपकी बारी",
+  "computerThinking": "कंप्यूटर सोच रहा है…",
+  "computerWins": "कंप्यूटर जीत गया!",
+  "draw": "खेल बराबरी पर है!",
+  "winner": "खिलाड़ी {player} जीत गया!",
+  "youWin": "आप जीत गए!",
+  "playerTurn": "खिलाड़ी {player} की बारी",
+  "appearance": "दिखावट",
+  "theme": "थीम",
+  "systemDefault": "सिस्टम डिफ़ॉल्ट",
+  "light": "हल्का",
+  "dark": "गहरा",
+  "language": "भाषा",
+  "singlePlayerGame": "एक खिलाड़ी वाला खेल",
+  "turnOrder": "चाल का क्रम",
+  "alwaysGoFirst": "हमेशा पहली चाल चलें",
+  "alwaysGoSecond": "हमेशा दूसरी चाल चलें",
+  "alternateEachGame": "हर खेल में बारी बदलें",
+  "singlePlayerOptionsHint": "ये विकल्प एक खिलाड़ी मोड पर लागू होते हैं।",
+  "switchToSinglePlayerHint": "इन विकल्पों को बदलने के लिए एक खिलाड़ी मोड पर जाएँ।",
+  "aboutDescription": "Flutter से बनाया गया टिक-टैक-टो खेल।",
+  "aboutGameplay": "कंप्यूटर या किसी अन्य खिलाड़ी के विरुद्ध खेलें।",
+  "privacyPolicyError": "गोपनीयता नीति नहीं खोली जा सकी।",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

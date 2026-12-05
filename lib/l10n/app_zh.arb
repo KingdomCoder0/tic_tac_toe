@@ -1,0 +1,58 @@
+{
+  "@@locale": "zh",
+  "appTitle": "井字棋",
+  "newGame": "新游戏",
+  "settings": "设置",
+  "game": "游戏",
+  "about": "关于",
+  "privacyPolicy": "隐私政策",
+  "openNavigationMenu": "打开导航菜单",
+  "collapseSidebar": "收起侧边栏",
+  "expandSidebar": "展开侧边栏",
+  "singlePlayer": "单人游戏",
+  "twoPlayer": "双人游戏",
+  "difficulty": "难度",
+  "easy": "简单",
+  "medium": "中等",
+  "hard": "困难",
+  "playAs": "选择棋子",
+  "firstPlayer": "先手玩家",
+  "secondPlayer": "后手玩家",
+  "yourTurn": "轮到你了",
+  "computerThinking": "电脑正在思考…",
+  "computerWins": "电脑获胜！",
+  "draw": "平局！",
+  "winner": "玩家 {player} 获胜！",
+  "youWin": "你赢了！",
+  "playerTurn": "轮到玩家 {player} 了",
+  "appearance": "外观",
+  "theme": "主题",
+  "systemDefault": "跟随系统",
+  "light": "浅色",
+  "dark": "深色",
+  "language": "语言",
+  "singlePlayerGame": "单人游戏",
+  "turnOrder": "出手顺序",
+  "alwaysGoFirst": "始终先手",
+  "alwaysGoSecond": "始终后手",
+  "alternateEachGame": "每局交替先后手",
+  "singlePlayerOptionsHint": "这些选项适用于单人模式。",
+  "switchToSinglePlayerHint": "切换到单人模式以更改这些选项。",
+  "aboutDescription": "使用 Flutter 构建的井字棋游戏。",
+  "aboutGameplay": "与电脑或另一位玩家对战。",
+  "privacyPolicyError": "无法打开隐私政策。",
+  "@winner": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  },
+  "@playerTurn": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      }
+    }
+  }
+}

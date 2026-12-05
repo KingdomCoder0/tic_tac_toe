@@ -80,15 +80,33 @@ class SettingsPage extends StatelessWidget {
                 items: [
                   DropdownMenuItem(
                     value: ThemeMode.system,
-                    child: Text(l10n.systemDefault),
+                    child: Row(
+                      children: [
+                        const Icon(Icons.brightness_6),
+                        const SizedBox(width: 12),
+                        Text(l10n.systemDefault),
+                      ],
+                    ),
                   ),
                   DropdownMenuItem(
                     value: ThemeMode.light,
-                    child: Text(l10n.light),
+                    child: Row(
+                      children: [
+                        const Icon(Icons.light_mode),
+                        const SizedBox(width: 12),
+                        Text(l10n.light),
+                      ],
+                    ),
                   ),
                   DropdownMenuItem(
                     value: ThemeMode.dark,
-                    child: Text(l10n.dark),
+                    child: Row(
+                      children: [
+                        const Icon(Icons.dark_mode),
+                        const SizedBox(width: 12),
+                        Text(l10n.dark),
+                      ],
+                    ),
                   ),
                 ],
                 onChanged: (mode) {
@@ -103,6 +121,7 @@ class SettingsPage extends StatelessWidget {
                 initialValue: locale?.languageCode ?? 'system',
                 decoration: InputDecoration(
                   labelText: l10n.language,
+                  prefixIcon: const Icon(Icons.translate),
                   border: const OutlineInputBorder(),
                 ),
                 items: [

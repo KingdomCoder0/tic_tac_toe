@@ -29,7 +29,7 @@ class _GamePageState extends State<GamePage> {
   final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
   late final GameController _controller;
 
-  bool _sidebarExpanded = true;
+  bool _sidebarExpanded = false;
   int _selectedDestination = 0;
 
   @override

@@ -4,7 +4,7 @@ description: "A Tic-Tac-Toe game built with Flutter."
 # pub.dev using `flutter pub publish`.
 publish_to: 'none'
 
-version: 1.2.1+3
+version: 1.2.2+4
 
 environment:
   sdk: ^3.13.3
@@ -46,7 +46,7 @@ msix_config:
   publisher_display_name: Patrick O'Connor
   identity_name: PatrickOConnor.Tic-Tac-ToeClassicGame
   publisher: CN=A3DC862A-65F6-47CB-AD5A-4F816BDE4C0C
-  msix_version: 1.2.1.0
+  msix_version: 1.2.2.0
   logo_path: assets/icons/Icon-512.png
   store: false
   languages: en, fr, de, es, it, pt, nl, pl, ru, zh, ja, ko, ar, bn, ca, eu, ga, hi, id, pa, ta, ur

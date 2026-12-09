@@ -253,7 +253,7 @@ class GameController extends ChangeNotifier {
   String status(AppLocalizations l10n) {
   if (winner != null) {
     if (_gameMode == GameMode.twoPlayer) {
-      return l10n.winner('Player $winner');
+      return l10n.winner('$winner');
     }
 
     return winner == humanMark

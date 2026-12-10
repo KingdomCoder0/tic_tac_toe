@@ -17,6 +17,7 @@ Play the latest version online
 
 ### Linux
 [![Download from the Snap Store](https://snapcraft.io/kingdom-coder-tic-tac-toe/badge.svg)](https://snapcraft.io/kingdom-coder-tic-tac-toe)
+[![kingdom-coder-tic-tac-toe](https://snapcraft.io/kingdom-coder-tic-tac-toe/trending.svg?name=0)](https://snapcraft.io/kingdom-coder-tic-tac-toe)
 
 ## Mobile
 ### Android

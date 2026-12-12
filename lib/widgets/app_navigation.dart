@@ -39,6 +39,8 @@ class AppNavigation extends StatelessWidget {
         ],
       );
     }
+    
+    final isRtl = Directionality.of(context) == TextDirection.rtl;
 
     return AnimatedContainer(
       duration: const Duration(milliseconds: 200),
@@ -47,14 +49,16 @@ class AppNavigation extends StatelessWidget {
       child: Column(
         children: [
           Align(
-            alignment: expanded ? Alignment.centerRight : Alignment.center,
-            child: IconButton(
-              tooltip: expanded
-                  ? l10n.collapseSidebar
-                  : l10n.expandSidebar,
-              icon: Icon(expanded ? Icons.menu_open : Icons.menu),
-              onPressed: onToggleExpanded,
-            ),
+            alignment: !expanded ? Alignment.center : isRtl ? Alignment.centerLeft : Alignment.centerRight,
+            child: Transform.flip(flipX: isRtl,
+              child: IconButton(
+                tooltip: expanded
+                    ? l10n.collapseSidebar
+                    : l10n.expandSidebar,
+                icon: Icon(expanded ? Icons.menu_open : Icons.menu),
+                onPressed: onToggleExpanded,
+              ),
+            )
           ),
           Expanded(
             child: NavigationRail(

@@ -32,7 +32,7 @@ Play the latest version online
 ## Mobile
 ### Android
 [![Download from Huawei AppGallery](https://img.shields.io/badge/Huawei_AppGallery-white?logo=huawei&logoColor=red)](https://appgallery.huawei.com/app/C119967387)
-
+### Fire OS
 [![Download from Amazon AppStore](https://img.shields.io/badge/Amazon_Appstore-orange?)](https://www.amazon.com/dp/B0HPQPY9VY)
 
 # Alternative Download Options
